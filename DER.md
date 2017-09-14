@@ -1,2 +1,1 @@
-Diagrama de Entidad Relacion
-![](https://postimg.org/image/jdo4qq8vp/)
+![DER](https://s26.postimg.org/hymk207sp/JDP_DER.png)
